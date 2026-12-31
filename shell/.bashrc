@@ -2,6 +2,10 @@
 # see /usr/share/doc/bash/examples/startup-files (in the package bash-doc)
 # for examples
 
+# Fedora system settings
+if [ -f /etc/fedora-release ] && [ -f /etc/bashrc ]; then . /etc/bashrc; fi
+export PATH="$HOME/.local/bin:$HOME/bin:$PATH"
+
 # If not running interactively, don't do anything
 case $- in
     *i*) ;;

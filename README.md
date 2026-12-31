@@ -2,12 +2,12 @@
  
 My dotfiles 😎😎😎
 
-## Setup
+## Setup (Fedora)
  
 **1. Clone this repo**
  
 ```bash
-git clone https://github.com/Bcomerfo/dotfiles.git ~/dotfiles
+git clone -b fedora git@github.com:Bcomerfo/dotfiles.git ~/dotfiles
 ```
  
 **2. Run the install script**
@@ -16,8 +16,4 @@ git clone https://github.com/Bcomerfo/dotfiles.git ~/dotfiles
 bash ~/dotfiles/install.sh
 ```
  
-**3. Reload your shell**
- 
-```bash
-source ~/.bashrc
-```
+**3. Log out and back in**
