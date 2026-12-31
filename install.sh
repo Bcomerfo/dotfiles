@@ -25,6 +25,12 @@ if command -v dnf >/dev/null; then
   sudo dnf install -y gcc gcc-c++ make
   # Node.js
   sudo dnf install -y nodejs npm
+  # Niri
+  sudo dnf install -y niri fuzzel
+  # Yazi (community COPR repository)
+  sudo dnf install -y dnf-plugins-core
+  sudo dnf copr enable -y lihaohong/yazi
+  sudo dnf install -y yazi
 
   # VS Code
   if ! command -v code >/dev/null; then
@@ -79,6 +85,14 @@ link nvim/.config    "$HOME/.config/nvim"
 
 # --- Tmux ---
 link tmux/.tmux.conf "$HOME/.tmux.conf"
+
+# --- Niri ---
+link niri/config.kdl "$HOME/.config/niri/config.kdl"
+
+# --- Yazi ---
+link yazi/yazi.toml   "$HOME/.config/yazi/yazi.toml"
+link yazi/keymap.toml "$HOME/.config/yazi/keymap.toml"
+link yazi/theme.toml  "$HOME/.config/yazi/theme.toml"
 
 # --- VS Code ---
 link vscode/settings.json    "$HOME/.config/Code/User/settings.json"
