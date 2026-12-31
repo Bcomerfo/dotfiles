@@ -27,6 +27,9 @@ sudo apt-get install -y build-essential
 sudo apt-get install -y nodejs npm
 # Ubuntu 24.04's apt Neovim is too old for LazyVim
 command -v nvim >/dev/null || sudo snap install nvim --classic || warn "Neovim install failed"
+# Yazi
+command -v yazi >/dev/null || sudo snap install yazi --classic || warn "Yazi install failed"
+# Niri is not installed here: Ubuntu 24.04 has no official package
 
 # --- Oh My Zsh and plugins ---
 [ -d "$HOME/.oh-my-zsh" ] ||
@@ -68,6 +71,14 @@ link nvim/.config    "$HOME/.config/nvim"
 
 # --- Tmux ---
 link tmux/.tmux.conf "$HOME/.tmux.conf"
+
+# --- Niri ---
+link niri/config.kdl "$HOME/.config/niri/config.kdl"
+
+# --- Yazi ---
+link yazi/yazi.toml   "$HOME/.config/yazi/yazi.toml"
+link yazi/keymap.toml "$HOME/.config/yazi/keymap.toml"
+link yazi/theme.toml  "$HOME/.config/yazi/theme.toml"
 
 # --- VS Code ---
 link vscode/settings.json    "$HOME/.config/Code/User/settings.json"
