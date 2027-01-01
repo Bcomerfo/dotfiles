@@ -1,0 +1,17 @@
+image=/home/bcomerfo/Pictures/wallpaper.jpg
+scaling=fill
+indicator-radius=100
+indicator-thickness=8
+inside-color=05070dcc
+ring-color=16233a
+key-hl-color=ffd0a8
+bs-hl-color=b85a42
+line-color=00000000
+separator-color=00000000
+text-color=ffd0a8
+inside-ver-color=05070dcc
+ring-ver-color=b85a42
+text-ver-color=ffd0a8
+inside-wrong-color=05070dcc
+ring-wrong-color=e05050
+text-wrong-color=e05050

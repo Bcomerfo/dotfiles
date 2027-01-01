@@ -107,4 +107,16 @@ if command -v code >/dev/null; then
   done < "$DOTFILES/vscode/extensions.txt"
 fi
 
+link niri/theme.kdl "$HOME/.config/niri/theme.kdl"
+link waybar/config.jsonc "$HOME/.config/waybar/config.jsonc"
+link waybar/style.css "$HOME/.config/waybar/style.css"
+link mako/config "$HOME/.config/mako/config"
+link fuzzel/fuzzel.ini "$HOME/.config/fuzzel/fuzzel.ini"
+link swaylock/config "$HOME/.config/swaylock/config"
+link starship/starship.toml "$HOME/.config/starship.toml"
+link nvim/.config/lua/plugins/theme.lua "$HOME/.config/nvim/lua/plugins/theme.lua"
+link wallpapers/wallpaper.jpg "$HOME/Pictures/wallpaper.jpg"
+# --- Niri desktop tools ---
+sudo dnf install -y waybar fuzzel mako swaybg swaylock swayidle xwayland-satellite
+command -v starship >/dev/null || curl -sS https://starship.rs/install.sh | sh -s -- -y
 echo "Done. Log out and back in. Backups (if any): $BACKUP"

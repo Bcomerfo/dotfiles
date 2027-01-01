@@ -1,0 +1,18 @@
+@define-color night #05070d;
+@define-color sea #16233a;
+@define-color rust #b85a42;
+@define-color glow #ffd0a8;
+
+* { font-family: monospace; font-size: 13px; min-height: 0; border: none; border-radius: 0; }
+window#waybar { background: alpha(@night, 0.88); color: @glow; border-bottom: 1px solid @sea; }
+#window, #clock, #tray, #cpu, #memory, #pulseaudio, #network, #battery { padding: 0 12px; }
+#window { color: alpha(@glow, 0.6); }
+#workspaces button { color: @rust; background: transparent; padding: 0 10px; border-bottom: 2px solid transparent; }
+#workspaces button.active { color: @glow; border-bottom-color: @glow; }
+#workspaces button:hover { background: @sea; }
+#clock { font-weight: bold; }
+#cpu, #memory, #pulseaudio, #network, #battery { border-bottom: 2px solid @sea; }
+#battery.warning { color: @rust; border-bottom-color: @rust; }
+#battery.critical:not(.charging) { background: @rust; color: @night; }
+tooltip { background: @night; border: 1px solid @rust; }
+tooltip label { color: @glow; }

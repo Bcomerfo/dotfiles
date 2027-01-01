@@ -1,0 +1,21 @@
+{
+  "layer": "top",
+  "position": "top",
+  "height": 34,
+  "margin-top": 0,
+  "margin-left": 0,
+  "margin-right": 0,
+  "spacing": 6,
+  "modules-left": ["niri/workspaces", "niri/window"],
+  "modules-center": ["clock"],
+  "modules-right": ["tray", "cpu", "memory", "pulseaudio", "network", "battery"],
+  "niri/workspaces": { "format": "{index}" },
+  "niri/window": { "max-length": 40 },
+  "clock": { "format": "{:%a %b %d  ·  %H:%M}", "tooltip-format": "<tt>{calendar}</tt>" },
+  "cpu": { "format": "CPU {usage}%" },
+  "memory": { "format": "RAM {percentage}%" },
+  "pulseaudio": { "format": "VOL {volume}%", "format-muted": "MUTED" },
+  "network": { "format-wifi": "WIFI {signalStrength}%", "format-ethernet": "LAN", "format-disconnected": "OFFLINE", "tooltip-format-wifi": "{essid}" },
+  "battery": { "format": "BAT {capacity}%", "format-charging": "CHG {capacity}%", "states": { "warning": 30, "critical": 15 } },
+  "tray": { "spacing": 8 }
+}

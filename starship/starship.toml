@@ -1,0 +1,21 @@
+add_newline = false
+format = '[\[](#4a6396)$username[@](#4a6396)$hostname $directory[\]](#4a6396) $git_branch$character'
+
+[username]
+show_always = true
+format = "[$user](#e08060)"
+
+[hostname]
+ssh_only = false
+format = "[$hostname](#b85a42)"
+
+[directory]
+format = "[$path]($style)"
+style = "bold #ffd0a8"
+
+[git_branch]
+format = "[$branch](#7e9cd8) "
+
+[character]
+success_symbol = '[\$](#ffd0a8)'
+error_symbol = '[\$](#e05050)'

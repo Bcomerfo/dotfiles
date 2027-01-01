@@ -1,0 +1,26 @@
+layout {
+    gaps 16
+    border {
+        off
+    }
+    focus-ring {
+        on
+        width 2
+        active-gradient from="#ffd0a8" to="#b85a42" angle=135
+        inactive-color "#16233a"
+    }
+    shadow {
+        on
+        softness 24
+        spread 3
+        offset x=0 y=6
+        color "#0006"
+    }
+}
+
+window-rule {
+    geometry-corner-radius 4
+    clip-to-geometry true
+}
+
+prefer-no-csd
